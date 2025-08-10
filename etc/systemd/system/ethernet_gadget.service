@@ -1,0 +1,13 @@
+[Unit]
+Description=Enable ethernet gadget 
+#After=multi-user.target
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/ethernet_config.sh
+
+[Install]
+WantedBy=multi-user.target
+

@@ -1,0 +1,6 @@
+bottle==0.13.4
+bottle-autodocs==0.1.24
+colorzero==2.0
+gpiozero==2.0.1
+lgpio==0.2.2.0
+RPi.GPIO==0.7.1

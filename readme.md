@@ -1,8 +1,10 @@
 # General
-* Setting up the ethernet gadget was a collosal PITA. See the folder "ethernet_gadget" for the scripts I used. 
+These are notes to myself. This project is not meant for public consumption, really.
+
+* Setting up the ethernet gadget was a collosal PITA. See other readme about that.
 * Use `raspi-config` to get wifi working. Easiest to keep the networking stable between host and the rpi, and just
 * enable wifi so the pi can talk to the internet when needed.
-* when you get networking working, use the web interface to `sudo apt update` and `sudo apt upgrade`. It'll prompt you
+* When you get networking working, use the web interface to `sudo apt update` and `sudo apt upgrade`. It'll prompt you
   about using initramfs. I chose the maintainer's version.
 
 
@@ -10,7 +12,7 @@
 * I used "bottle"
 
 ## installing bottle
-No need to install pip
+python3 -m venv /home/bill/led_web_app/venv
 sudo apt install python3-bottle
 Give python permission to bind to low ports:
 ```
